@@ -258,7 +258,7 @@
     "msw": "^2.12.11",
     "react": "catalog:",
     "react-dom": "catalog:",
-    "react-router": "^8.0.0",
+    "react-router": "^8.5.1",
     "rollup-plugin-node-externals": "^8.1.2",
     "storybook": "^10.6.0",
     "tailwind-merge": "^3.5.0",

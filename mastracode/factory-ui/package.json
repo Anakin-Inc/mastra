@@ -29,7 +29,7 @@
     "lucide-react": "catalog:",
     "react": "catalog:",
     "react-dom": "catalog:",
-    "react-router": "^8.0.0",
+    "react-router": "^8.5.1",
     "zod": "catalog:"
   },
   "devDependencies": {
